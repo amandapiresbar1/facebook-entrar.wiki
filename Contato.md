@@ -1,0 +1,10 @@
+Site Oficial:[http://badaueonline.com.br/facebook-entrar-login/](http://badaueonline.com.br/facebook-entrar-login/)<br/>
+Facebook: [https://www.facebook.com/Amanda-Pires-Barbosa-1376761505711875/](https://www.facebook.com/Amanda-Pires-Barbosa-1376761505711875/)<br/>
+Twitter: [https://twitter.com/amandapiresbar1](https://twitter.com/amandapiresbar1)<br/>
+Instagram: [https://www.instagram.com/barbosapires6447/](https://www.instagram.com/barbosapires6447/)<br/>
+Youtube: [https://www.youtube.com/watch?v=f2sc3zrylWA](https://www.youtube.com/watch?v=f2sc3zrylWA)<br/>
+About.me: [https://about.me/barbosapires](https://about.me/barbosapires)<br/>
+Ask.fm: [https://ask.fm/amandapiresbar1](https://ask.fm/amandapiresbar1)<br/>
+Pintrest: [https://br.pinterest.com/pin/649925789946223883/](https://br.pinterest.com/pin/649925789946223883/)<br/>
+Ello: [https://ello.co/amandapiresbar1](https://ello.co/amandapiresbar1)<br/>
+Flickr: [https://www.flickr.com/photos/150771929@N02/35662333266/in/datetaken/](https://www.flickr.com/photos/150771929@N02/35662333266/in/datetaken/)<br/>
